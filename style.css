@@ -1,0 +1,90 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: aliceblue;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Header & Box Styling */
+.box {
+    width: 100%;
+    padding: 20px;
+    background-color: #2880b9;
+    color: white;
+    margin-bottom: 20px;
+}
+
+section {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Button & Link Styling */
+.btn {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.pendaftaran, .back {
+    background-color: #2880b9;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.pendaftaran a, .back a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pendaftaran:hover, .back:hover {
+    background-color: #1a5a82;
+}
+
+/* Form Styling */
+fieldset {
+    border: 2px solid #2880b9;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    text-align: left;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #2880b9;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+input[type="text"], input[type="password"], select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #2880b9;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}

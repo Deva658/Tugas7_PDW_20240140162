@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <form>
+            <fieldset>
+                <legend>Formulir Biodata Mahasiswa</legend>
+                <p>Nama : <input type="text" name="nama" placeholder="Masukkan Nama Lengkap"></p>
+                <p>Alamat : <input type="text" name="alamat"></p>
+                
+                <p>Jenis Kelamin :<br>
+                    <input type="radio" name="jk" value="Laki-laki" checked> Laki-Laki
+                    <input type="radio" name="jk" value="Perempuan"> Perempuan
+                </p>
+
+                <p>Kota Asal :
+                    <select name="kota">
+                        <option>Yogyakarta</option>
+                        <option>Bekasi</option>
+                        <option>Bandung</option>
+                    </select>
+                </p>
+
+                <p>Deskripsi Diri :<br>
+                    <textarea rows="5" placeholder="Ceritakan sedikit tentang dirimu..."></textarea>
+                </p>
+                <p><input type="submit" value="Simpan Biodata"></p>
+            </fieldset>
+        </form>
+        <button class="back"><a href="index.html">Kembali ke Home</a></button>
+    </section>
+</body>
+</html>
